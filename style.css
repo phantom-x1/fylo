@@ -1,0 +1,473 @@
+body {
+    padding: 0px;
+    margin: 0px;
+    background-color: rgb(20, 27, 44);
+}
+
+.body-container {
+    justify-content: center;
+    background-image: url(bg-curvy-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 100% 100%;
+}
+
+header .header-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.menu a {
+    text-decoration: none;
+    margin-left: 40px;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+}
+
+.menu-link {
+    display: inline-block;
+    transition: transform .25s ease;
+}
+
+.menu-link:hover {
+    transform: rotate(20deg);
+}
+
+
+main {
+    place-items: center;
+    margin-bottom: 0px;
+}
+
+
+.middle img {
+    width: 600px;
+    margin: auto;
+}
+
+.middle-text h1 {
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    color: white;
+    transition: transform .25s ease;
+}
+
+.middle-text h1:hover {
+    transform: scale(1.4);
+}
+
+.middle-text p {
+    color: white;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    transition: transform .25s ease;
+}
+
+.middle-text p:hover {
+     transform: scale(1.4);
+}
+
+
+.middle-text p a {   
+    font-family: "Montserrat", sans-serif;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(33, 173, 198);
+    border-radius: 30px;
+    font-size: 13px;
+    margin: auto;
+    place-items: center;
+}
+
+
+.grid-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 50px;
+  padding: 10px;
+  font-size: 10px;
+  margin-top: 90px;
+}
+
+.item1 {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;  
+}
+
+.item2 {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    text-align: center; 
+}
+
+.item3 {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    text-align: center; 
+}
+
+.item4 {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    text-align: center; 
+}
+
+.main-container2 {
+    display: flex;
+    align-items: center;
+    
+}
+
+.pic2 img {
+   width: 500px;
+}
+
+.container2-text {
+    margin-left: 30px;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+}
+
+.container2-text a {
+    color: aqua;
+    text-decoration: underline;
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    align-items: center;
+    
+}
+
+.container2-text a img {
+    width: 15px;
+    height: 15px;
+    margin-left:5px;
+}
+
+.grid-container2 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 90px;
+  padding: 10px;
+  
+}
+
+.grid-1 {
+    grid-column: 1;
+  background-color: rgb(26, 38, 59);
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  padding: 15px;
+  margin-top: 40px;
+  
+}
+
+.grid-1 p {
+    font-size: 13px;
+}
+
+.grid-2 {
+    background-color: rgb(26, 38, 59);
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    padding: 15px;
+    margin-left: 15px;
+    margin-top: 40px;
+
+}
+
+.grid-2 p {
+    font-size: 13px;
+}
+
+.grid-3 { 
+    background-color: rgb(26, 38, 59);
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    padding: 15px;
+    margin-left: 15px;
+    margin-top: 40px;
+}
+
+.profile-1 img {
+    width: 30px;
+    border-radius: 50px;
+}
+
+.profile-1 {
+    display: flex;
+    align-items: center;
+}
+
+.profile-1-text {
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.profile-1-text h4 {
+    margin-bottom: 0px;
+}
+
+.profile-1-text p {
+    margin-top: 0px;
+    font-size: smaller;
+}
+
+.profile-2 img {
+    width: 30px;
+    border-radius: 50px;
+}
+
+.profile-3 img {
+    width: 30px;
+    border-radius: 50px;
+}
+
+.grid-3 p {
+    font-size: 13px;
+}
+
+
+.end-1 {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    background-color: rgb(32, 44, 79);
+    padding: 40px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 1px 5px;
+    margin-top: 150px;
+    margin-bottom: -80px;
+    height:200px;
+    z-index: 10;
+    position: relative;
+}
+
+.end-1 h1 {
+    margin-bottom: 5px;
+}
+
+.end-1 p {
+    margin-top: 0px;
+    font-size: 13px;
+}
+
+.end-box {
+    display: flex;
+    margin-top: 40px;
+}
+
+.end-1 textarea {
+    color: grey;
+    padding: 10px;
+    height: 20px;
+    width: 60%;
+    border-radius: 40px;
+    border: none;
+}
+
+.end-1 a {
+    color: white;
+    background-color: rgb(53, 126, 229);
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 20px;
+    margin-left: 20px;
+    font-size: 13px;
+}
+
+.footer-end {
+    display: flex;
+    justify-content: space-around;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    
+}
+
+.list-1 li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.footer1-end {
+    margin-left: 90px;
+    margin-top: 40px;
+}
+
+.end0 { 
+    display: flex;
+    align-items: center;
+    
+
+}
+
+.end0 img {
+    align-items: center;
+    margin-bottom: 40px;
+    margin-right: 10px;
+}
+
+.end1 {
+    display: flex;
+    align-items: center;
+}
+
+.end1 img {
+    margin-right: 20px;
+}
+
+.media-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 70px;
+}
+
+footer {
+    background-color: rgb(14, 17, 39);
+    padding-top: 150px;
+    margin-top: 0px;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 992px) {
+    header .header-container {
+        display: flex;
+        width: 600px;
+    }
+
+    .body-container {
+        width: fit-content;
+        padding: 10px;
+        place-items: center;
+        display: grid;
+        grid-template-columns: auto;
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: auto;
+        font-size: 18px;
+    }
+
+    .main-container2 {
+        display: grid;
+        grid-template-columns: auto;
+    }
+
+    .container2-text h1 {
+        display: none;  
+    }
+
+    .quotation img {
+        margin-bottom: 0px;
+    }
+
+    .grid-container2 {
+        display: grid;
+        grid-template-columns: auto;
+    }
+
+    .grid-container2 p {
+        font-size: 22px;
+    }
+
+    .grid-container2 h4 {
+        font-size: 20px;
+    }
+
+    .grid-2 {
+        margin-left: 0;
+    }
+
+    .grid-3 {
+        margin-left: 0;
+    }
+
+    .end-1 {
+        width: 400px;
+        height: 350px;
+    }
+
+    .end-1 h1 {
+        font-size: 26px;
+    }
+
+    .end-1 p {
+        font-size: 25px;
+    }
+
+    .end-box {
+        display: grid;
+        grid-template-columns: auto;
+        place-items: center;
+        margin: auto;
+        align-items: center;
+    }
+
+    .end-1 a {
+        width: 90%;
+        margin-left: 0px;
+    }
+    
+    .end-1 textarea {
+        width: 90%;
+        margin-bottom: 15px;
+        margin-left: 0px;
+    }
+
+    .footer-end {
+        display: grid;
+        grid-template-columns: auto;
+        justify-content: start;
+        margin-left: 35px;
+
+    }
+
+    .end0 p {
+        font-size: 30px;
+    }
+    .end1 p {
+        font-size: 30px;
+    }
+
+    footer {
+        width: 680px;
+    }
+
+    .list-1 li {
+        font-size: 30px;
+    }
+
+    footer .footer1-end img {
+        width: 300px;
+    }
+
+    .media-button {
+        display: flex;
+        align-items: center;
+        justify-content: none;
+        margin-top: 50px;
+    }
+    
+}
+
+@media (min-width: 993px) {
+    .container2-text h2 {
+        display: none;
+    }
+}
+
+
+
+
